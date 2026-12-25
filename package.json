@@ -1,0 +1,17 @@
+{
+  "name": "smallworld",
+  "version": "1.0.0",
+  "description": "Vector search from scratch in TypeScript, with a search you can watch step by step",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "exports": "./src/index.ts",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "check": "tsc",
+    "bench": "node tools/bench.ts",
+    "build": "esbuild web/app.ts --bundle --minify --format=iife --loader:.i8=binary --outfile=web/app.js"
+  },
+  "devDependencies": { "@types/node": "^22", "esbuild": "^0.25", "typescript": "^5.9" }
+}
